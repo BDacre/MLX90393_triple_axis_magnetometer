@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "MLX90393")(type "KiCad")(uri "/home/bailey/Repos/PCBs/_libraries/MLX90393SLWABA011RE/MLX90393SLW-ABA-011-RE/MLX90393SLW-ABA-011-RE.kicad_sym")(options "")(descr ""))
+)
